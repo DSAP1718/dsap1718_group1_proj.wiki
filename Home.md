@@ -75,6 +75,8 @@ This project is designed to create a spectrogram from an recorded audio from Mat
 -- Type the hop size for each window, also determined the overlap of each window.
 
 #### 3.) MATLAB
+
+![3_1](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/3_1.PNG)
 - Run the *generateSpec.m* to create a .bmp file of the values from the excel.
 
 # Future Update
