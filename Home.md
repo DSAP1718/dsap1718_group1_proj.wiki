@@ -37,15 +37,30 @@ This project is designed to create a spectrogram from an recorded audio from Mat
 #### 2.) Excel GUI
  
 - Run the *Spectrogram.xlsm* then the Raw Data Sheet will contain the sample values.
+
 - Click the Functions sheet that contains 4 buttons:
+
+![2_1_1](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_1_1.PNG)
 -- Calculate Window
+
+![2_1_2](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_1_2.PNG)
 -- Calculate FFT of Windows
+
+![2_1_3](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_1_3.PNG)
 -- Normalize
+
+![2_1_4](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_1_4.PNG)
 -- Spectrogram
 
 - With the parameters:
+
+![2_2_1](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_2_1.PNG)
 -- FFT Size
+
+![2_2_2](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_2_2.PNG)
 -- Window
+
+![2_2_3](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_2_3.PNG)
 -- Overlap/Hop size
 
 ##### 2.1) Buttons
@@ -53,15 +68,12 @@ This project is designed to create a spectrogram from an recorded audio from Mat
 -  Calculate Window 
 -- Click this button to print out values of the windows given the *window* in the parameter fields.
 
-![2_2_1](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_2_1.PNG)
 - Calculate FFT of Windows 
 -- Click this button to caculate the FFT of each window. 
 
 - Normalize 
 -- Click this button to normalize the values of the FFT.
 
-![2_2_2](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_2_2.PNG)
-![2_2_3](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_2_3.PNG)
 - Spectrogram
 -- Click this button to compute for the magnitude of each window and the grayscaled values of each window. This will also print the greyscaled values to sheet 3 for Matlab importation.
 
