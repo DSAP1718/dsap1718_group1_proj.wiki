@@ -7,9 +7,9 @@
 </h1>
 
 <p align="center">
-<a href="">Jordan Michael M. Bolinas</a> | <a href="">Gilly Lea E. Damandaman</a> | <a href="">Edil Gester T. Garcia</a> | <a href="">Jedidiah P. Garcia</a> 
+<a href="">Jordan Michael M. Bolinas</a> | <a href="https://github.com/gillyleadamandaman">Gilly Lea E. Damandaman</a> | <a href="https://github.com/EdilGarcia">Edil Gester T. Garcia</a> | <a href="https://github.com/jedidiahgarcia">Jedidiah P. Garcia</a> 
 <br>
-<a href="">Rose Mae S. Pusancho</a> | <a href="">John Lester F. Verceles</a> | <a href="">Ceasar Jem Rick D. Zubiri</a>
+<a href="https://github.com/rosasmayooo">Rose Mae S. Pusancho</a> | <a href="https://github.com/lestergaryen">John Lester F. Verceles</a> | <a href="https://github.com/jemzubiri">Ceasar Jem Rick D. Zubiri</a>
 </p>
 <br>
 
@@ -67,10 +67,10 @@ This project is designed to create a spectrogram from an recorded audio from Mat
 ##### 2.1) Buttons
 
 ![2_2](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_2.PNG) 
--  **Calculate Window **
+-  **Calculate Window**
 -- Click this button to print out values of the windows given the *window* in the parameter fields.
 
-- **Calculate FFT of Windows **
+- **Calculate FFT of Windows**
 -- Click this button to caculate the FFT of each window. 
 
 - **Normalize** 
