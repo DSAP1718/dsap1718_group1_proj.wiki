@@ -1,8 +1,5 @@
 <h1 align="center">
   <br>
-  <a href="https://github.com/DSAP1718/dsap1718_group4_proj"><img src="./img/sample.jpg"/></a>
-  <br>
-  <br>
   SPEECH ANALYTICS USING SPECTROGRAM
   <br>
   EXCEL-GUI ANALYZER
@@ -16,7 +13,11 @@
 </p>
 <br>
 
-This project is designed to creates a spectrogram from an recorded audio from Matlab and then the Excel will compute the window function given the parameters of window length and hop size, Fast Fourier Transform with the parameters of the FFT size, and lastly to compute the spectrogram of the samples. Finally, exporting the data back to Matlab and generate a .bmp file of the grayscaled image.
+Abstract—An important aid in analysis & display of speech is sound spectrogram. It represents time-frequency intensity display of short time spectrum. The quality of speech can be studied by visual inspection of spectrogram. This is one of the important applications of spectrogram in speech processing especially in speech enhancement. Another application of spectrogram is in isolating voiced and unvoiced regions. But to conclude from visual inspection the clarity of spectrogram is also important. Before plotting the spectrogram, the time domain speech signal is converted to frequency domain. The transform domain used plays vital role in resolution of spectrogram. Generally, Fast Fourier Transform is used to convert the time domain signal into frequency domain signal. This paper discusses the step by step procedure of using this transform for converting the time domain speech signal into frequency domain before plotting spectrogram that is used for speech analytics.
+
+Index Terms—Fast Fourier Transform (FFT), Spectrogram, Speech Analytics
+
+This project is designed to create a spectrogram from an recorded audio from Matlab and then the Excel will compute the window function given the parameters of window length and hop size, Fast Fourier Transform with the parameters of the FFT size, and lastly to compute the spectrogram of the samples. Finally, exporting the data back to Matlab and generate a .bmp file of the grayscaled image.
 
 # Instructions
 
