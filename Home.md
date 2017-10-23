@@ -22,28 +22,46 @@ This project is designed to create a spectrogram from an recorded audio from Mat
 # Instructions
 
 #### 1.) MATLAB GUI
+
+![1_1](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/1_1.PNG)
+<br>
 - Run the *SpectrogramMain.m* then it will show the interface of recording an audio. 
+
+![1_2](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/1_2.PNG)
+<br>
 - Enter desired amount of time that MATLAB will record the voice.
+
+![1_3](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/1_3.PNG)
 - Click the yes button when another window shows to export in Excel the sample values to Raw Data Sheet. 
-#### 2.) Excel GUI 
+
+#### 2.) Excel GUI
+ 
 - Run the *Spectrogram.xlsm* then the Raw Data Sheet will contain the sample values.
 - Click the Functions sheet that contains 4 buttons:
 -- Calculate Window
 -- Calculate FFT of Windows
 -- Normalize
 -- Spectrogram
+
 - With the parameters:
 -- FFT Size
 -- Window
 -- Overlap/Hop size
 
-##### 2.1) Buttons 
+##### 2.1) Buttons
+ 
 -  Calculate Window 
 -- Click this button to print out values of the windows given the *window* in the parameter fields.
+
+![2_2_1](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_2_1.PNG)
 - Calculate FFT of Windows 
 -- Click this button to caculate the FFT of each window. 
+
 - Normalize 
 -- Click this button to normalize the values of the FFT.
+
+![2_2_2](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_2_2.PNG)
+![2_2_3](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_2_3.PNG)
 - Spectrogram
 -- Click this button to compute for the magnitude of each window and the grayscaled values of each window. This will also print the greyscaled values to sheet 3 for Matlab importation.
 
