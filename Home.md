@@ -24,7 +24,7 @@ This project is designed to create a spectrogram from an recorded audio from Mat
 #### 1.) Matlab GUI
 - Run the SpectrogramMain.m and it will show an interface with a record time. 
 
-<image href="![](C:\Users\Edil Gester Garcia\Desktop\Final Project - Spectrogram)"> </image>
+<image src="![](C:\Users\Edil Gester Garcia\Desktop\Final Project - Spectrogram)">
 
 - Enter desired amount of time Matlab will record.
 - After recording, another window will show and it will export the sample values to the first sheet name [Raw Data] 
