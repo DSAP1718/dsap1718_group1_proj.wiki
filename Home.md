@@ -22,15 +22,15 @@ This project is designed to create a spectrogram from an recorded audio from Mat
 # Instructions
 
 #### 1.) MATLAB GUI
-- Run the SpectrogramMain.m then it will show the interface of recording an audio. 
-- Enter desired amount of time Matlab will record.
-- After recording, another window will show and it will export the sample values to the first sheet name [Raw Data] 
+- Run the *SpectrogramMain.m* then it will show the interface of recording an audio. 
+- Enter desired amount of time that MATLAB will record the voice.
+- Click the yes button when another window shows to export in Excel the sample values to Raw Data Sheet. 
 #### 2.) Excel GUI 
-- After exporting the data from Matlab to Excel, the first sheet will contain the samples.
-- The second sheet, the "*Functions*" sheet, will contain 4 buttons:
+- Run the *Spectrogram.xlsm* then the Raw Data Sheet will contain the sample values.
+- Click the Functions sheet that contains 4 buttons:
 -- Calculate Window
 -- Calculate FFT of Windows
--- Normalise
+-- Normalize
 -- Spectrogram
 - With the parameters:
 -- FFT Size
@@ -39,25 +39,25 @@ This project is designed to create a spectrogram from an recorded audio from Mat
 
 ##### 2.1) Buttons 
 -  Calculate Window 
--- This will print out values of the windows given the *window* in the parameter fields.
+-- Click this button to print out values of the windows given the *window* in the parameter fields.
 - Calculate FFT of Windows 
--- This will caculate the FFT of each window. 
+-- Click this button to caculate the FFT of each window. 
 - Normalize 
--- This will normalize the values of the FFT.
+-- Click this button to normalize the values of the FFT.
 - Spectrogram
--- This will compute for the magnitude of each window and the grayscaled values of each window. This will also print the greyscaled values to sheet 3 for Matlab importation.
+-- Click this button to compute for the magnitude of each window and the grayscaled values of each window. This will also print the greyscaled values to sheet 3 for Matlab importation.
 
-##### 2.1) Parameters
+##### 2.2) Parameters
 - FFT Size
--- The size of Radix that it will perform
+-- Type the size of radix that it will perform.
 - Window
--- The length of each window. This will be equal to FFT size.
+-- Type the length of each window. This will be equal to FFT size.
 -- *Futher updates will replace this to hanning size*
 - Overlap/Hop size
--- The hop size for each window, also determined the overlap of each window.
+-- Type the hop size for each window, also determined the overlap of each window.
 
-#### 3.) Back to Matlab
-- Running the *generateSpec.m* will create a .bmp file of the values from the excel.
+#### 3.) MATLAB
+- Run the *generateSpec.m* to create a .bmp file of the values from the excel.
 
 # Future Update
 The team is currently developing the application to allow larger size of the FFT because the FFT size is striclty at 32 radix and is also improving the output of the program.
