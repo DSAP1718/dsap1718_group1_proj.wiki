@@ -35,7 +35,8 @@ This project is designed to create a spectrogram from an recorded audio from Mat
 - Click the yes button when another window shows to export in Excel the sample values to Raw Data Sheet. 
 
 #### 2.) Excel GUI
- 
+
+![2_1](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_1.PNG) 
 - Run the *Spectrogram.xlsm* then the Raw Data Sheet will contain the sample values.
 
 - Click the Functions sheet that contains 4 buttons:
@@ -64,7 +65,8 @@ This project is designed to create a spectrogram from an recorded audio from Mat
 -- Overlap/Hop size
 
 ##### 2.1) Buttons
- 
+
+![2_2](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_2.PNG) 
 -  Calculate Window 
 -- Click this button to print out values of the windows given the *window* in the parameter fields.
 
@@ -78,11 +80,15 @@ This project is designed to create a spectrogram from an recorded audio from Mat
 -- Click this button to compute for the magnitude of each window and the grayscaled values of each window. This will also print the greyscaled values to sheet 3 for Matlab importation.
 
 ##### 2.2) Parameters
+
+![2_3](https://github.com/DSAP1718/dsap1718_group1_proj/blob/master/Other%20Files/Screenshots/2_3.PNG)
 - FFT Size
 -- Type the size of radix that it will perform.
+
 - Window
 -- Type the length of each window. This will be equal to FFT size.
 -- *Futher updates will replace this to hanning size*
+
 - Overlap/Hop size
 -- Type the hop size for each window, also determined the overlap of each window.
 
